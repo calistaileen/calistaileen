@@ -30,7 +30,7 @@ I'm a Management Information Systems senior at **National Chi Nan University**, 
 - Built backend with **PHP + MySQL**
 - Integrated **OpenAI API** for personalized itinerary recommendations
 - Led a cross-functional team of 5 | Multi-language support (EN/ZH)
-- 🔗 [View Project](https://github.com/calistasiktiawan/ai-adventure-planner)
+- 🔗 [View Project](https://github.com/calistaileen/ai-adventure-planner)
 
 ---
 
